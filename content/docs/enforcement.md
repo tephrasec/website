@@ -15,7 +15,7 @@ agent:
     dryRun: true      # report what would be refused; refuse nothing
 ```
 
-Only pods with the opt-in label `tephra.dev/enforce: "true"` are refused anything, never pods in
+Only pods with the opt-in label `tephrasec.tech/enforce: "true"` are refused anything, never pods in
 `kube-system` or the agent's namespace, never the node's own processes and never the container runtime.
 Refusals are pinned in the kernel and stay in force while the agent restarts.
 
